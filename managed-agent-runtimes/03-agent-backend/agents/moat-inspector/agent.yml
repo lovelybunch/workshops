@@ -1,0 +1,62 @@
+name: moat-inspector
+description: "Audits which of a company's claimed advantages would survive a team with AI."
+
+# The agent's home in Coconut: instructions, goals, skills, memory and tasks.
+space: your-moat-inspector-space  # Set this if you try the optional agent.
+# true adds a line to bootstrap.md asking the agent to write a run record
+# to <space>/runs/ after each meaningful run.
+run_records: true
+
+runtimes:
+  claude:
+    model: claude-opus-5-5
+    api_key_env: ANTHROPIC_API_KEY
+    # Built-in tools run in the vendor's sandbox. permission is allow (run
+    # unattended), ask (wait for a person) or auto (the runtime decides per call).
+    tools:
+      # allow: `tanline chat -m` and scheduled runs have nobody to approve a call.
+      default: { enabled: true, permission: allow }
+      # The outside view in the ninety-day test needs the web.
+      web_search: { enabled: true, permission: allow }
+      web_fetch: { enabled: true, permission: allow }
+    networking:
+      type: unrestricted  # The default allows no public hosts, so search would fail.
+    # The agent's connection to its agent space. It reads its instructions
+    # here at the start of every session, so the default is allow.
+    coconut_mcp:
+      permission: allow
+      # The variable holding the Coconut agent key this agent runs as.
+      agent_key_env: COCONUT_AGENT_KEY
+      # tools:
+      #   context_delete_shared_page: { enabled: false }
+    # More can be added to this runtime, by hand or with a command:
+    #
+    #   secrets:                 # `tanline secret add`: for APIs and CLIs that are
+    #     - name: GITHUB_TOKEN   # not MCP servers. The sandbox sees a placeholder;
+    #       allowed_hosts: [api.github.com]   # the value goes only to these hosts.
+    #
+    #   schedules:               # `tanline schedule add`: a fresh session, started
+    #     - name: work-tasks     # by the vendor, with this message.
+    #       cron: "0 9 * * 1-5"
+    #       timezone: America/Chicago
+    #       message: Check your task backlog and work the next queued task.
+    #
+    # MCP servers (`tanline connector add`). One that needs a fixed token takes
+    # token_env; one that needs a sign-in takes auth: { type: oauth }.
+    mcp_servers: []
+    # Work the queue in tasks/ without anyone at the terminal. Paused; fire it with
+    # `tanline schedule run moat-inspector work-tasks --runtime claude`.
+    schedules:
+      - name: work-tasks
+        cron: "0 9 * * 1-5"
+        timezone: America/Chicago
+        enabled: false
+        message: Check your task backlog and work the next queued task.
+
+# One vendor agent per environment. Settings here override runtimes above.
+environments:
+  demo: {}
+  # production:
+  #   claude:
+  #     model: claude-opus-5-5
+  #     api_key_env: ANTHROPIC_API_KEY_PRODUCTION

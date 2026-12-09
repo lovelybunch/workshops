@@ -1,0 +1,11 @@
+# Secrets: copy .env.example to .env in each project.
+.env
+.env.*
+!.env.example
+
+# Tanline state: vendor agent IDs for whoever provisioned them.
+tanline.lock.json
+tanline.lock.json.tmp
+tanline.lock.json.lock/
+
+.DS_Store

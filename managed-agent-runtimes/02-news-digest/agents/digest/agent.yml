@@ -1,0 +1,58 @@
+name: digest
+description: A weekday briefing on managed-agent releases, saved to the workshop space.
+space: your-digest-space  # Replace with the space where you want to save briefings.
+
+# The same task and timetable on three runtimes. Each schedule starts paused;
+# fire one now with `tanline schedule run digest morning --runtime <provider>`.
+runtimes:
+  claude:
+    model: claude-opus-5-5
+    api_key_env: ANTHROPIC_API_KEY
+    coconut_mcp:
+      permission: allow  # Scheduled runs have nobody to approve the save.
+      agent_key_env: COCONUT_AGENT_KEY
+    tools:
+      default: { enabled: true, permission: allow }  # Scheduled runs have nobody to approve calls.
+      web_search: { enabled: true, permission: allow }
+      web_fetch: { enabled: true, permission: allow }
+    networking:
+      type: unrestricted  # Web search and fetch need public hosts; the default allows none.
+    schedules:
+      - name: morning
+        cron: "0 8 * * 1-5"
+        timezone: America/Chicago
+        enabled: false
+        message: Prepare today's managed-agent news digest.
+
+  openai:
+    model: gpt-5.6-luna
+    api_key_env: OPENAI_API_KEY
+    coconut_mcp:
+      permission: allow  # Scheduled runs have nobody to approve the save.
+      agent_key_env: COCONUT_AGENT_KEY
+    networking:
+      type: unrestricted  # Lets the hosted sandbox reach release-note pages.
+    schedules:
+      - name: morning
+        cron: "0 8 * * 1-5"
+        timezone: America/Chicago
+        enabled: false
+        message: Prepare today's managed-agent news digest.
+
+  gemini:
+    model: gemini-4-hydrogen
+    api_key_env: GEMINI_API_KEY
+    coconut_mcp:
+      permission: allow  # Scheduled runs have nobody to approve the save.
+      agent_key_env: COCONUT_AGENT_KEY
+    networking:
+      type: unrestricted  # Enables Google Search and URL Context.
+    schedules:
+      - name: morning
+        cron: "0 8 * * 1-5"
+        timezone: America/Chicago
+        enabled: false
+        message: Prepare today's managed-agent news digest.
+
+environments:
+  demo: {}

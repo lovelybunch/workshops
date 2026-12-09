@@ -1,0 +1,5 @@
+name: agent-backend
+
+coconut:
+  url: https://api.coconut.md
+  credential_env: COCONUT_API_KEY
