@@ -1,0 +1,41 @@
+{
+  "name": "coconut-agent-flight-recorder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent observability with OpenTelemetry GenAI spans, a Coconut flight recorder, oversight reports and trace-to-eval replays.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15"
+  },
+  "scripts": {
+    "preflight": "tsx scripts/preflight.ts",
+    "seed": "tsx seed.ts",
+    "instrument": "tsx 01-instrument/run.ts",
+    "record": "tsx 02-flight-recorder/run.ts",
+    "oversight": "tsx 03-oversight/report.ts",
+    "evals:build": "tsx 04-traces-to-evals/build-cases.ts",
+    "evals:replay": "tsx 04-traces-to-evals/replay.ts",
+    "policy": "tsx scripts/policy.ts",
+    "otlp:sink": "tsx scripts/otlp-sink.ts",
+    "rehearse": "sh scripts/rehearse.sh",
+    "selftest": "tsx selftest.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "@opentelemetry/api": "^1.10.0",
+    "@opentelemetry/context-async-hooks": "^3.2.0",
+    "@opentelemetry/core": "^3.2.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.303.0",
+    "@opentelemetry/resources": "^3.2.0",
+    "@opentelemetry/sdk-trace": "^3.2.0",
+    "@opentelemetry/semantic-conventions": "^1.45.0",
+    "coconut": "^0.4.0",
+    "coconut-sdk": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.0",
+    "typescript": "^5.9.3"
+  }
+}
