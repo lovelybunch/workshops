@@ -1,0 +1,5 @@
+lane,carrier,rate_usd_per_pallet,transit_days,notes
+Harbour Road to Copra Industrial Park,Reef Runner Logistics,38.50,1,daily
+Harbour Road to Breadfruit Quay,Reef Runner Logistics,22.00,1,twice daily
+Isla Fictiva to Isla Menor,Reef Runner Logistics,96.00,2,barge Tuesdays and Fridays
+Breadfruit Quay to Harbour Road,Palm Shade Cold Storage,0.00,0,included in lease

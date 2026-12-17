@@ -1,0 +1,25 @@
+{
+  "name": "coconut-beachcomb-box",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Comb a Box drive into Coconut with beachcomb: an MCP source mapped to Box's remote MCP server, rehearsed offline against a local stand-in.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "preflight": "node scripts/preflight.mjs",
+    "selftest": "node scripts/selftest.mjs",
+    "box-tools": "node scripts/box-tools.mjs",
+    "make-drive": "python3 scripts/make_drive.py",
+    "tide": "node scripts/tide.mjs",
+    "renewals": "node scripts/renewals.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "beachcomb": "^0.1.1",
+    "coconut": "^0.4.0",
+    "coconut-sdk": "^0.4.0",
+    "zod": "^4.1.0"
+  }
+}

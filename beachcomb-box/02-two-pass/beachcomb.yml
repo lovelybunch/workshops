@@ -1,0 +1,124 @@
+# 02 · Two passes over Box. A cheap model tags every file from its first
+# 4,000 characters; a stronger model then close-reads the contracts only,
+# and a digest reads everything except files tagged as personal data.
+#
+#   ../lagoon.mjs run beachcomb.yml --dry-run            plan and cost with the real models
+#   ../lagoon.mjs run beachcomb.yml -e parrot --local    offline: the parrot, pages to disk
+#   ../lagoon.mjs run beachcomb.yml -e parrot            land in the space
+name: box-two-pass
+
+config:
+  target: driftwood-box # a space you own; or --set target=<slug>
+
+  sources:
+    corpus:
+      type: mcp
+      folder: "0" # Box folder ID, quoted
+      server:
+        url: https://mcp.box.com
+        headers:
+          Authorization: "Bearer {{ $env.BOX_TOKEN }}"
+      # UNVERIFIED against Box: see ../01-rehearsal/beachcomb.yml and README.
+      list:
+        tool: list_folder_content_by_folder_id
+        args: { folder_id: "{{ source.folder }}", limit: 100 }
+        items: entries
+        fields: { id: id, name: name, mimeType: type, modifiedTime: modified_at }
+        page: { arg: marker, from: next_marker }
+        extensions: { file: md }
+        skip: [folder, web_link]
+      read:
+        tool: get_file_content
+        args: { file_id: "{{ file.id }}" }
+        text: content
+
+  models:
+    fast:
+      provider: anthropic
+      model: claude-haiku-5-5
+      maxTokens: 1500
+      maxInputTokens: 90000
+      price: { input: 0.1, output: 0.5 }
+    deep:
+      provider: anthropic
+      model: claude-opus-5-5
+      effort: high
+      maxTokens: 16000
+      maxInputTokens: 180000
+      price: { input: 4, output: 20 }
+
+  goalsFile: goals.md
+
+  variables:
+    company: Mango Freight Co.
+    prefix: mango-freight
+
+  budget:
+    maxCost: 5 # USD; a dry run fails if the estimate alone is higher
+
+  limits:
+    maxDocuments: 200
+    maxSheetRows: 500
+
+  manifest:
+    path: "{{ vars.prefix }}/SOURCE-MANIFEST"
+  changes:
+    path: "{{ vars.prefix }}/runs/{{ run.id }}-changes"
+  map:
+    path: "{{ vars.prefix }}/drive-map"
+    from: inventory
+    by: [documentType, vendor]
+  receipt:
+    path: "{{ vars.prefix }}/runs/{{ run.id }}"
+
+  environments:
+    # beachcomb's built-in mock: every file gets the same tags, so it shows the
+    # flow but not the selection.
+    rehearsal:
+      models:
+        fast: { provider: mock, model: mock-fast }
+        deep: { provider: mock, model: mock-deep }
+    # The parrot (../box-lagoon/parrot.mjs): rule-based answers that depend on
+    # the file, behind an OpenAI-compatible endpoint. ../lagoon.mjs starts it.
+    parrot:
+      models:
+        fast: { provider: openai-compatible, model: parrot, baseUrl: "http://127.0.0.1:8799/v1" }
+        deep: { provider: openai-compatible, model: parrot, baseUrl: "http://127.0.0.1:8799/v1" }
+
+stages:
+  # ---- pass 1: tag every file, cheaply ---------------------------------------
+  - name: inventory
+    over: document
+    model: fast
+    output: json
+    head: 4000 # the tag is about the file, not every clause
+    promptFile: prompts/inventory.md
+
+  # ---- pass 2: close-read the contracts only ---------------------------------
+  - name: close-read
+    over: document
+    model: deep
+    select: { from: inventory, path: documentType, equals: contract }
+    promptFile: prompts/close-read.md
+    land:
+      path: "{{ vars.prefix }}/contracts/{{ doc.slug }}"
+      title: "Contract notes: {{ doc.name }}"
+      ifExists: update
+      metadata:
+        source-file: "{{ doc.name }}"
+        box-file-id: "{{ doc.id }}"
+        source-sha256: "{{ doc.sha256 }}"
+        run-id: "{{ run.id }}"
+
+  # ---- one digest of the drive, personal data kept out ------------------------
+  - name: digest
+    over: corpus
+    model: deep
+    select: { from: inventory, path: personalData, equals: true, exclude: true }
+    promptFile: prompts/digest.md
+    land:
+      path: "{{ vars.prefix }}/drive-digest"
+      title: "Mango Freight shared drive: digest"
+      ifExists: update
+      metadata:
+        run-id: "{{ run.id }}"

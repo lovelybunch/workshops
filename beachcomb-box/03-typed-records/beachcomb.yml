@@ -1,0 +1,108 @@
+# 03 · Typed records. The same inventory as 02, then one `vendor-contract`
+# record per signed contract, checked against the space's template before
+# it is written. Afterwards a metadata query answers "what renews in the
+# next 90 days?" with no model in the loop.
+#
+#   npx coco page put <space>/templates/vendor-contract ...   (once; see README)
+#   ../lagoon.mjs run beachcomb.yml --dry-run              checks the template too
+#   ../lagoon.mjs run beachcomb.yml -e parrot --local
+#   ../lagoon.mjs run beachcomb.yml -e parrot
+#   npm run renewals -- --as-of 2026-12-17
+name: box-contract-records
+
+config:
+  target: driftwood-box # a space you own, with the vendor-contract template
+
+  sources:
+    corpus:
+      type: mcp
+      folder: "0" # Box folder ID, quoted
+      server:
+        url: https://mcp.box.com
+        headers:
+          Authorization: "Bearer {{ $env.BOX_TOKEN }}"
+      # UNVERIFIED against Box: see ../01-rehearsal/beachcomb.yml and README.
+      list:
+        tool: list_folder_content_by_folder_id
+        args: { folder_id: "{{ source.folder }}", limit: 100 }
+        items: entries
+        fields: { id: id, name: name, mimeType: type, modifiedTime: modified_at }
+        page: { arg: marker, from: next_marker }
+        extensions: { file: md }
+        skip: [folder, web_link]
+      read:
+        tool: get_file_content
+        args: { file_id: "{{ file.id }}" }
+        text: content
+
+  models:
+    fast:
+      provider: anthropic
+      model: claude-haiku-5-5
+      maxTokens: 1500
+      price: { input: 0.1, output: 0.5 }
+    deep:
+      provider: anthropic
+      model: claude-opus-5-5
+      effort: high
+      maxTokens: 8000
+      price: { input: 4, output: 20 }
+
+  goalsFile: ../02-two-pass/goals.md
+
+  variables:
+    company: Mango Freight Co.
+    prefix: vendor-register
+
+  budget:
+    maxCost: 5
+
+  manifest:
+    path: "{{ vars.prefix }}/SOURCE-MANIFEST"
+  changes:
+    path: "{{ vars.prefix }}/runs/{{ run.id }}-changes"
+  receipt:
+    path: "{{ vars.prefix }}/runs/{{ run.id }}"
+
+  environments:
+    rehearsal:
+      models:
+        fast: { provider: mock, model: mock-fast }
+        deep: { provider: mock, model: mock-deep }
+    parrot:
+      models:
+        fast: { provider: openai-compatible, model: parrot, baseUrl: "http://127.0.0.1:8799/v1" }
+        deep: { provider: openai-compatible, model: parrot, baseUrl: "http://127.0.0.1:8799/v1" }
+
+stages:
+  - name: inventory
+    over: document
+    model: fast
+    output: json
+    head: 4000
+    promptFile: ../02-two-pass/prompts/inventory.md
+
+  # One record per signed contract. Drafts and everything else stay out.
+  - name: contract-record
+    over: document
+    model: deep
+    select: { from: inventory, path: signedContract, equals: true }
+    output: records
+    promptFile: prompts/contract-record.md
+    land:
+      path: "vendor-contracts/{{ item.slug }}"
+      title: "{{ item.title }}"
+      template: vendor-contract
+      # A living register: a changed contract updates its record. Use `fail`
+      # instead when records must never be overwritten without a person.
+      ifExists: update
+      metadata:
+        vendor: "{{ item.vendor }}"
+        renewal-date: "{{ item.renewal-date }}"
+        notice-by: "{{ item.notice-by }}"
+        notice-days: "{{ item.notice-days }}"
+        auto-renew: "{{ item.auto-renew }}"
+        annual-value: "{{ item.annual-value }}"
+        status: "{{ item.status }}"
+        source-file: "{{ doc.name }}"
+        box-file-id: "{{ doc.id }}"

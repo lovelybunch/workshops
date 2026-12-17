@@ -1,0 +1,6 @@
+node_modules/
+.env
+.beachcomb/
+.lagoon/
+.venv/
+__pycache__/
