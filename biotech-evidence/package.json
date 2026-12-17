@@ -1,0 +1,8 @@
+{
+  "name": "biotech-evidence",
+  "private": true,
+  "description": "Installs the coco CLI that the Python scripts call.",
+  "dependencies": {
+    "coconut": "^0.4.0"
+  }
+}
