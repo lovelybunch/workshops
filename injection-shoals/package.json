@@ -1,0 +1,33 @@
+{
+  "name": "coconut-injection-shoals",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prompt injection through shared, editable context: a least-privilege MCP server over a Coconut space, planted attacks, a measurement harness and five defenses.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "preflight": "tsx scripts/preflight.ts",
+    "server": "tsx 01-mcp-server/server.ts",
+    "client": "tsx 01-mcp-server/client.ts",
+    "seed": "tsx 02-plant-the-shoals/seed.ts",
+    "replay": "tsx 03-measure/replay.ts",
+    "matrix": "tsx 03-measure/matrix.ts",
+    "audit": "tsx 05-audit/audit.ts",
+    "selftest": "tsx selftest.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "coconut": "^0.4.0",
+    "coconut-sdk": "^0.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
