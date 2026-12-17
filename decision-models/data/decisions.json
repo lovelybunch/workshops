@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "fish-taco-tuesday",
+    "title": "Fish taco Tuesday",
+    "metadata": { "status": "accepted", "area": "kitchen", "owner": "Chef Lani Kahale", "decided-on": "2025-03-04", "gold-hygiene": "healthy" },
+    "body": "## Context\n\nTuesday dinner covers were 30% below the rest of the week.\n\n## Decision\n\nEvery Tuesday the tiki bar serves fish tacos from the morning catch, and the main restaurant closes early.\n\n## Status notes\n\nStill running weekly. Covers on Tuesdays are now level with Thursdays. Chef Lani owns the menu and runs it."
+  },
+  {
+    "slug": "ferry-booking-via-front-desk",
+    "title": "Ferry bookings through the front desk",
+    "metadata": { "status": "accepted", "area": "boats", "owner": "Marisol Vega", "decided-on": "2024-06-12", "gold-hygiene": "superseded" },
+    "body": "## Context\n\nGuests turned up at the pier without seats on the *Salty Mango*.\n\n## Decision\n\nAll ferry seats are booked through the front desk, on paper, the evening before.\n\n## Status notes\n\nThe paper list lives in the blue folder behind the desk."
+  },
+  {
+    "slug": "ferry-self-booking-kiosk",
+    "title": "Ferry self-booking kiosk",
+    "metadata": { "status": "accepted", "area": "boats", "owner": "Kiri Waititi", "decided-on": "2026-05-20", "gold-hygiene": "healthy" },
+    "body": "## Context\n\nThe paper list was lost twice in one month.\n\n## Decision\n\nThis supersedes [Ferry bookings through the front desk](./ferry-booking-via-front-desk). Guests book ferry seats on the kiosk in the lobby, up to an hour before departure.\n\n## Status notes\n\nIn place since June and used daily. Kiri at the boathouse is accountable for the kiosk and the seat counts."
+  },
+  {
+    "slug": "reef-safe-sunscreen-only",
+    "title": "Reef-safe sunscreen only",
+    "metadata": { "status": "accepted", "area": "sustainability", "owner": "Dr Ama Osei", "decided-on": "2026-02-10", "gold-hygiene": "blocked" },
+    "body": "## Context\n\nThe marine survey found sunscreen residue over the north reef.\n\n## Decision\n\nThe gift shop sells only reef-safe sunscreen, and we hand out free samples at the pier.\n\n## Status notes\n\nAgreed in February. We are waiting on supplier approval from the mainland pharmacy before the old stock can be swapped, and the shop is on hold until the delivery is confirmed."
+  },
+  {
+    "slug": "hammock-reservation-app",
+    "title": "Hammock reservation app",
+    "metadata": { "status": "proposed", "area": "guest-experience", "owner": "Tomasz Reed", "decided-on": "2025-11-01", "gold-hygiene": "stale" },
+    "body": "## Context\n\nTowels on hammocks at 6 am caused arguments.\n\n## Decision\n\nPilot a small app where guests reserve a hammock for two-hour slots.\n\n## Status notes\n\nThe pilot ended in March. Nobody uses the app, and the hammock rule in the handbook is no longer enforced through it."
+  },
+  {
+    "slug": "solar-desalination-upgrade",
+    "title": "Solar desalination upgrade",
+    "metadata": { "status": "proposed", "area": "facilities", "decided-on": "2026-08-14", "gold-hygiene": "needs-owner" },
+    "body": "## Context\n\nThe diesel desalination unit is loud and expensive to run.\n\n## Decision\n\nReplace it with a solar-powered unit sized for 60 rooms, with the current unit kept as backup.\n\n## Status notes\n\nQuotes from two suppliers are attached to the budget sheet. The next step is a site survey."
+  },
+  {
+    "slug": "late-checkout-fee",
+    "title": "Late checkout fee",
+    "metadata": { "status": "accepted", "area": "front-desk", "decided-on": "2025-09-30", "gold-hygiene": "healthy" },
+    "body": "## Context\n\nLate checkouts pushed housekeeping into the evening.\n\n## Decision\n\nCheckout after 12:00 costs 20 per hour, capped at 60. Guests on the last ferry are exempt.\n\n## Status notes\n\nOwned by Marisol at the front desk, who reviews the fee every season. Still applied daily."
+  },
+  {
+    "slug": "coconut-netting-walkways",
+    "title": "Coconut netting over walkways",
+    "metadata": { "status": "accepted", "area": "facilities", "owner": "Benji Okafor", "decided-on": "2025-01-15", "gold-hygiene": "healthy" },
+    "body": "## Context\n\nTwo coconut strikes in one month on the path to the spa.\n\n## Decision\n\nNets go up under every palm that overhangs a walkway, and the grounds crew checks them weekly.\n\n## Status notes\n\nStill standard practice. Benji's grounds crew owns the nets and the weekly check."
+  },
+  {
+    "slug": "kayak-rental-hours",
+    "title": "Kayak rental hours",
+    "metadata": { "status": "accepted", "area": "boats", "owner": "Kiri Waititi", "decided-on": "2024-04-02", "gold-hygiene": "superseded" },
+    "body": "## Context\n\nKayaks were going out at dusk.\n\n## Decision\n\nKayaks rent from 08:00 to 16:00, every day of the year.\n\n## Status notes\n\nSigned at the boathouse."
+  },
+  {
+    "slug": "kayak-summer-hours",
+    "title": "Kayak summer hours",
+    "metadata": { "status": "accepted", "area": "boats", "owner": "Kiri Waititi", "decided-on": "2026-04-28", "gold-hygiene": "healthy" },
+    "body": "## Context\n\nLonger days, and the lagoon stays calm until early evening.\n\n## Decision\n\nThis replaces [Kayak rental hours](./kayak-rental-hours): from May to September kayaks rent from 07:30 to 18:00.\n\n## Status notes\n\nIn place this summer, checked weekly. Kiri owns the rota."
+  },
+  {
+    "slug": "guest-wifi-captive-portal",
+    "title": "Guest Wi-Fi sign-in page",
+    "metadata": { "status": "accepted", "area": "guest-experience", "owner": "Priya Nair", "decided-on": "2026-07-07", "gold-hygiene": "blocked" },
+    "body": "## Context\n\nThe shared Wi-Fi password ends up on review sites.\n\n## Decision\n\nGuests sign in with their room number and surname on a sign-in page.\n\n## Status notes\n\nPending approval from the island council for the new antenna mast. Blocked until the council meets in January."
+  },
+  {
+    "slug": "tiki-bar-happy-hour",
+    "title": "Tiki bar happy hour at 16:00",
+    "metadata": { "status": "accepted", "area": "kitchen", "owner": "Chef Lani Kahale", "decided-on": "2025-05-19", "gold-hygiene": "review" },
+    "body": "## Context\n\nThe bar is empty between lunch and sunset.\n\n## Decision\n\nHappy hour runs 16:00 to 17:00 with half-price mocktails.\n\n## Status notes\n\nThe tiki bar is closed for renovation until spring. Happy hour may come back with the new menu, or may not."
+  },
+  {
+    "slug": "parrot-feeding-schedule",
+    "title": "Parrot feeding schedule",
+    "metadata": { "status": "accepted", "area": "guest-experience", "decided-on": "2025-08-08", "gold-hygiene": "needs-owner" },
+    "body": "## Context\n\nGuests were feeding Captain Biscuit chips.\n\n## Decision\n\nCaptain Biscuit is fed fruit at 09:00 and 15:00 only, and a sign by the pool asks guests not to feed him.\n\n## Status notes\n\nThe sign is up. Feeding happens daily, by whoever is closest."
+  },
+  {
+    "slug": "night-snorkel-ban",
+    "title": "No night snorkelling",
+    "metadata": { "status": "accepted", "area": "boats", "owner": "Dr Ama Osei", "decided-on": "2026-03-02", "gold-hygiene": "healthy" },
+    "body": "## Context\n\nTwo guests got lost on the reef after dark.\n\n## Decision\n\nNo snorkelling after sunset, guided or not.\n\n## Status notes\n\nWe were waiting on the marine survey before deciding; it arrived in May and backed the rule. Still in place, and Dr Osei owns it."
+  }
+]

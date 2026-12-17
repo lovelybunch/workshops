@@ -1,0 +1,16 @@
+{
+  "name": "notice",
+  "title": "Notice",
+  "content": "# {Notice}\n",
+  "frontmatter": {
+    "description": "A dated notice or incident write-up. Links to the handbook pages it touches.",
+    "defaultPathPrefix": "notices",
+    "metadataSchema": {
+      "additionalKeys": "allow",
+      "fields": [
+        { "key": "kind", "type": "select", "options": ["notice", "incident"], "required": true },
+        { "key": "effective", "type": "date", "required": true }
+      ]
+    }
+  }
+}

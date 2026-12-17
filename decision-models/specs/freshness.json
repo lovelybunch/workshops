@@ -1,0 +1,63 @@
+{
+  "id": "freshness",
+  "version": 1,
+  "description": "Is a handbook page still true, given newer notices and incidents that link to it?",
+  "instructions": "The evidence is one handbook page, then the newer notices and incidents that link to it, under === NEWER EVIDENCE ===. Judge the page against the newer evidence only.",
+  "questions": [
+    {
+      "name": "staleness",
+      "type": "score",
+      "prompt": "How far has the page drifted from what the newer evidence says?",
+      "levels": [
+        {
+          "value": "current",
+          "description": "The newer evidence agrees with the page, or does not touch anything it says."
+        },
+        {
+          "value": "drift",
+          "description": "Small details moved (a name, a room, a contact) but a reader would still do the right thing."
+        },
+        {
+          "value": "outdated",
+          "description": "Something a reader relies on has changed, such as a price, a time or a step."
+        },
+        {
+          "value": "contradicted",
+          "description": "The newer evidence directly contradicts the page; following it now would send people wrong."
+        }
+      ],
+      "keywords": [
+        "from",
+        "now",
+        "no longer",
+        "changed",
+        "instead",
+        "new",
+        "moved",
+        "renamed"
+      ],
+      "mock": {
+        "feature": "novel-facts",
+        "temperature": 0.5,
+        "noise": 0.45
+      }
+    },
+    {
+      "name": "contradiction",
+      "type": "predicate",
+      "prompt": "Does the newer evidence contradict a specific time, price or instruction on the page?",
+      "keywords": [
+        "no longer",
+        "instead",
+        "changed",
+        "from now"
+      ],
+      "mock": {
+        "feature": "novel-facts",
+        "temperature": 1.0,
+        "noise": 0.4,
+        "bias": -2.2
+      }
+    }
+  ]
+}

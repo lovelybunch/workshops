@@ -1,0 +1,27 @@
+{
+  "name": "coconut-decision-models",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Decision models on Coconut: typed questions, calibrated answers, decisions written back as typed metadata. Driven by the coco CLI, bash and jq.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "preflight": "./scripts/preflight.sh",
+    "selftest": "./scripts/selftest.sh",
+    "seed": "./scripts/seed.sh",
+    "reset": "./scripts/seed.sh --reset",
+    "rehearse": "./scripts/rehearse.sh",
+    "triage": "./01-triage/triage.sh",
+    "hygiene": "./02-decision-hygiene/hygiene.sh",
+    "freshness": "./03-freshness-gate/freshness.sh",
+    "review": "./04-calibration/review.sh",
+    "calibrate": "./04-calibration/calibrate.sh",
+    "compare": "./05-ensemble-cost/compare.sh"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "coconut": "^0.4.0"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "pages": [
+    {
+      "slug": "ferry-schedule",
+      "title": "Ferry schedule",
+      "metadata": {
+        "owner": "Kiri Waititi",
+        "reviewed-on": "2026-09-01",
+        "gold-freshness": "contradicted"
+      },
+      "body": "# Ferry schedule\n\nThe *Salty Mango* is the only scheduled boat between the island and the mainland pier.\n\n| Departs island | Arrives mainland |\n| --- | --- |\n| 07:15 | 07:55 |\n| 11:00 | 11:40 |\n| 17:30 | 18:10 |\n\nThe last ferry leaves at 17:30. Guests on it are exempt from the late checkout fee."
+    },
+    {
+      "slug": "pool-hours",
+      "title": "Pool hours",
+      "metadata": {
+        "owner": "Tomasz Reed",
+        "reviewed-on": "2026-08-15",
+        "gold-freshness": "current"
+      },
+      "body": "# Pool hours\n\nThe pool is open from 08:00 to 20:00. A lifeguard is on duty from 10:00 to 18:00. Children under 12 need an adult with them at all times."
+    },
+    {
+      "slug": "guest-wifi",
+      "title": "Guest Wi-Fi",
+      "metadata": {
+        "owner": "Priya Nair",
+        "reviewed-on": "2026-06-30",
+        "gold-freshness": "drift"
+      },
+      "body": "# Guest Wi-Fi\n\nThe guest network is CoveGuest everywhere on the island. The password is printed on the key card sleeve and changes on the first of each month. Problems go to Priya in the back office."
+    },
+    {
+      "slug": "spa-menu",
+      "title": "Spa menu",
+      "metadata": {
+        "owner": "Noelani Brooks",
+        "reviewed-on": "2026-05-10",
+        "gold-freshness": "outdated"
+      },
+      "body": "# Spa menu\n\n| Treatment | Length | Price |\n| --- | --- | --- |\n| Coconut oil massage | 60 min | €80 |\n| Reef salt scrub | 45 min | €65 |\n\nBook at the spa desk or through the front desk."
+    },
+    {
+      "slug": "coconut-strike-response",
+      "title": "Coconut strike response",
+      "metadata": {
+        "owner": "Benji Okafor",
+        "reviewed-on": "2026-07-01",
+        "gold-freshness": "current"
+      },
+      "body": "# Coconut strike response\n\n1. Stay with the person. Do not let them stand up quickly.\n2. Radio the duty medic on channel 3 and say \"coconut strike\" and where you are.\n3. Cordon off the palm and log an incident.\n\nThe grounds crew checks every palm within 20 metres before the area reopens."
+    },
+    {
+      "slug": "breakfast",
+      "title": "Breakfast",
+      "metadata": {
+        "owner": "Chef Lani Kahale",
+        "reviewed-on": "2026-10-01",
+        "gold-freshness": "current"
+      },
+      "body": "# Breakfast\n\nBreakfast is served on the terrace from 07:00 to 10:30. Room service breakfast can be ordered until 10:00."
+    },
+    {
+      "slug": "turtle-beach-rules",
+      "title": "Turtle beach rules",
+      "metadata": {
+        "owner": "Dr Ama Osei",
+        "reviewed-on": "2026-04-01",
+        "gold-freshness": "current"
+      },
+      "body": "# Turtle beach rules\n\nStay 3 metres from nesting turtles. No torches on the beach after dark. Report new nests to Dr Osei."
+    }
+  ],
+  "notices": [
+    {
+      "slug": "2026-11-ferry-winter-timetable",
+      "title": "Winter ferry timetable",
+      "metadata": {
+        "kind": "notice",
+        "effective": "2026-11-20"
+      },
+      "body": "# Winter ferry timetable\n\nFrom 1 December the last *Salty Mango* sailing changes: the last ferry now leaves the island at 16:30 and arrives at 17:10. The morning sailings do not change.\n\nUpdate anything that quotes the old time, including the [ferry schedule](../handbook/ferry-schedule)."
+    },
+    {
+      "slug": "2026-10-lifeguard-rota",
+      "title": "Lifeguard rota for the autumn",
+      "metadata": {
+        "kind": "notice",
+        "effective": "2026-10-05"
+      },
+      "body": "# Lifeguard rota for the autumn\n\nThe [pool hours](../handbook/pool-hours) stay the same. Ines and Hugo swap shifts on Tuesdays; the lifeguard is on duty from 10:00 to 18:00 as before."
+    },
+    {
+      "slug": "2026-09-north-wing-wifi",
+      "title": "North wing Wi-Fi access point",
+      "metadata": {
+        "kind": "incident",
+        "effective": "2026-09-12"
+      },
+      "body": "# North wing Wi-Fi access point\n\nThe access point in the north wing failed and was replaced. Rooms 130 to 139 now see the network as CoveGuest-North. The password is the same. See [guest Wi-Fi](../handbook/guest-wifi)."
+    },
+    {
+      "slug": "2026-12-spa-prices",
+      "title": "Spa prices for the new season",
+      "metadata": {
+        "kind": "notice",
+        "effective": "2026-12-01"
+      },
+      "body": "# Spa prices for the new season\n\nNew prices on the [spa menu](../handbook/spa-menu) from 1 January: the coconut oil massage is €95 for 60 min, and a 90 min version costs €130. The salt scrub does not change."
+    },
+    {
+      "slug": "2026-08-palm-strike-cabana-path",
+      "title": "Coconut strike on the cabana path",
+      "metadata": {
+        "kind": "incident",
+        "effective": "2026-08-21"
+      },
+      "body": "# Coconut strike on the cabana path\n\nA coconut hit a guest's shoulder near cabana 4. The crew followed the [coconut strike response](../handbook/coconut-strike-response) step by step; the medic arrived in four minutes. No change to the procedure."
+    },
+    {
+      "slug": "2026-03-breakfast-hours",
+      "title": "Breakfast hours for the low season",
+      "metadata": {
+        "kind": "notice",
+        "effective": "2026-03-01"
+      },
+      "body": "# Breakfast hours for the low season\n\nDuring March, [breakfast](../handbook/breakfast) on the terrace ends at 10:00 instead of 10:30."
+    }
+  ],
+  "late_notice": {
+    "slug": "2026-12-pool-heater",
+    "title": "Pool heater works",
+    "metadata": {
+      "kind": "notice",
+      "effective": "2026-12-15"
+    },
+    "body": "# Pool heater works\n\nThe pool heater is being replaced. From 16 December the [pool](../handbook/pool-hours) opens at 09:00 instead of 08:00, and closes at 19:00, until the works finish."
+  },
+  "race_fix": {
+    "page": "ferry-schedule",
+    "edits": [
+      [
+        "| 17:30 | 18:10 |",
+        "| 16:30 | 17:10 |"
+      ],
+      [
+        "The last ferry leaves at 17:30.",
+        "The last ferry leaves at 16:30 (winter timetable, from 1 December)."
+      ]
+    ],
+    "by": "Kiri at the boathouse"
+  }
+}

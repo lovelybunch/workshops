@@ -1,0 +1,144 @@
+{
+  "id": "triage",
+  "version": 1,
+  "description": "Route one guest or crew request at Coconut Cove Resort, and flag the ones that cannot wait.",
+  "instructions": "You triage requests that reach the Coconut Cove Resort ops desk. The evidence is one request. Answer only from what it says.",
+  "questions": [
+    {
+      "name": "route",
+      "type": "choice",
+      "prompt": "Which team should own this request?",
+      "options": [
+        {
+          "value": "housekeeping",
+          "description": "Cleaning and tidying: a room not made up, towels, bed linen, bath mats, a mop, bins, smells, sand in the room, minibar restocking.",
+          "keywords": [
+            "towel",
+            "towels",
+            "sheets",
+            "linen",
+            "pillow",
+            "pillows",
+            "cleaning",
+            "clean",
+            "housekeeping",
+            "minibar",
+            "sand"
+          ]
+        },
+        {
+          "value": "maintenance",
+          "description": "Anything broken or not working in a room or building: air conditioning, a room that is too hot, hot water, power and sockets, sparks, doors, windows, locks, fans.",
+          "keywords": [
+            "broken",
+            "leak",
+            "leaking",
+            "aircon",
+            "air conditioning",
+            "shower",
+            "toilet",
+            "bulb",
+            "lock",
+            "fan",
+            "power",
+            "flood",
+            "flooding"
+          ]
+        },
+        {
+          "value": "kitchen",
+          "description": "Food and drink: room service, breakfast, coffee, eggs, cakes, ice, picnic hampers, allergies and dietary needs, the tiki bar.",
+          "keywords": [
+            "breakfast",
+            "dinner",
+            "lunch",
+            "food",
+            "allergy",
+            "allergic",
+            "vegan",
+            "menu",
+            "room service",
+            "cocktail",
+            "gluten"
+          ]
+        },
+        {
+          "value": "boats",
+          "description": "The ferry and every crossing to the mainland, transfers, sea conditions, snorkel and dive trips, kayaks and anything on the water.",
+          "keywords": [
+            "ferry",
+            "snorkel",
+            "snorkelling",
+            "kayak",
+            "boat",
+            "transfer",
+            "dive",
+            "diving",
+            "pier"
+          ]
+        },
+        {
+          "value": "front-desk",
+          "description": "Bookings, bills, invoices, refunds, check-in and check-out, moving to another room, names on paperwork, friends arriving.",
+          "keywords": [
+            "bill",
+            "invoice",
+            "refund",
+            "checkout",
+            "check-out",
+            "booking",
+            "charged",
+            "receipt",
+            "reservation",
+            "deposit"
+          ]
+        },
+        {
+          "value": "other",
+          "description": "None of the above, or too unclear to route. A person will read it.",
+          "fallback": true
+        }
+      ],
+      "mock": {
+        "temperature": 0.45,
+        "noise": 0.55,
+        "fallbackBias": 1.1
+      }
+    },
+    {
+      "name": "urgent",
+      "type": "predicate",
+      "prompt": "Does this need someone on site within the hour: a safety risk, an injury or allergic reaction, a guest stranded or locked out, or water or power failing?",
+      "keywords": [
+        "injured",
+        "injury",
+        "bleeding",
+        "allergic",
+        "reaction",
+        "stranded",
+        "locked out",
+        "flooding",
+        "flood",
+        "sparking",
+        "smoke",
+        "emergency",
+        "right now",
+        "can't breathe",
+        "stuck"
+      ],
+      "negativeKeywords": [
+        "no rush",
+        "whenever",
+        "tomorrow",
+        "next week",
+        "not urgent",
+        "when you can"
+      ],
+      "mock": {
+        "temperature": 1.7,
+        "noise": 0.35,
+        "bias": -1.4
+      }
+    }
+  ]
+}

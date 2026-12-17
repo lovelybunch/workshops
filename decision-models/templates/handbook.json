@@ -1,0 +1,27 @@
+{
+  "name": "handbook",
+  "title": "Handbook page",
+  "content": "# {Handbook page}\n",
+  "frontmatter": {
+    "description": "A page of the Coconut Cove crew handbook. The freshness gate records which version it judged, against which evidence.",
+    "defaultPathPrefix": "handbook",
+    "metadataSchema": {
+      "additionalKeys": "allow",
+      "fields": [
+        { "key": "owner", "type": "string" },
+        { "key": "reviewed-on", "type": "date", "required": true },
+        { "key": "gold-freshness", "type": "select", "options": ["current", "drift", "outdated", "contradicted"] },
+        { "key": "freshness", "type": "select", "options": ["current", "drift", "outdated", "contradicted"] },
+        { "key": "freshness-p", "type": "number", "min": 0, "max": 1 },
+        { "key": "freshness-band", "type": "select", "options": ["auto", "review"] },
+        { "key": "contradiction-p", "type": "number", "min": 0, "max": 1 },
+        { "key": "freshness-version", "type": "number", "description": "The page version the verdict applies to." },
+        { "key": "freshness-evidence", "type": "string", "description": "Fingerprint of the newer evidence that was judged (paths and versions)." },
+        { "key": "decided-by", "type": "string" },
+        { "key": "decision-spec", "type": "string" },
+        { "key": "thresholds", "type": "string" },
+        { "key": "decided-at", "type": "datetime" }
+      ]
+    }
+  }
+}
