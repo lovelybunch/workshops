@@ -1,0 +1,17 @@
+{
+  "description": "One signed vendor contract: who, when it renews, how much notice, what it costs.",
+  "defaultPathPrefix": "vendor-contracts",
+  "metadataSchema": {
+    "fields": [
+      { "key": "vendor", "type": "text", "required": true },
+      { "key": "renewal-date", "type": "date", "required": true },
+      { "key": "notice-by", "type": "date", "required": true },
+      { "key": "notice-days", "type": "number" },
+      { "key": "auto-renew", "type": "select", "options": ["yes", "no"], "required": true },
+      { "key": "annual-value", "type": "number" },
+      { "key": "status", "type": "select", "options": ["active", "expiring", "terminated"], "default": "active", "required": true },
+      { "key": "source-file", "type": "text" },
+      { "key": "box-file-id", "type": "text" }
+    ]
+  }
+}
