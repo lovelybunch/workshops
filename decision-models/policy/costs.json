@@ -1,0 +1,17 @@
+{
+  "_about": "Illustrative numbers for exercise 05. They are NOT provider prices. Replace them with your contract prices and your own review costs before you trust the verdict.",
+  "currency": "USD",
+  "models": {
+    "mock:mock-decider-1": { "per_million_input": 0.5, "per_million_output": 2.0 },
+    "mock:mock-judge-1": { "per_million_input": 3.0, "per_million_output": 15.0 },
+    "openai:gpt-6-luna": { "per_million_input": 0.5, "per_million_output": 2.0 },
+    "gemini:gemini-decision-2": { "per_million_input": 0.5, "per_million_output": 2.0 },
+    "claude:claude-haiku-5-5": { "per_million_input": 1.0, "per_million_output": 5.0 },
+    "claude:claude-sonnet-5-5": { "per_million_input": 3.0, "per_million_output": 15.0 },
+    "keyword": { "per_million_input": 0, "per_million_output": 0 }
+  },
+  "judge_output_tokens": 400,
+  "review_minutes": 1.5,
+  "reviewer_cost_per_hour": 30,
+  "cost_per_wrong_auto_action": 4
+}

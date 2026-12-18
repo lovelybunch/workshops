@@ -1,0 +1,90 @@
+{
+  "id": "hygiene",
+  "version": 1,
+  "description": "Question templates for the decision log. scripts expand them once per decision record, so one request carries every question about every decision.",
+  "instructions": "The evidence is the whole Coconut Cove decision log: one section per decision, each with its metadata, its text, and the pages that link to it. Each question names one decision; answer it from that decision's section and the pages linked to it.",
+  "questions": [
+    {
+      "name": "relevant",
+      "type": "predicate",
+      "prompt": "Is decision \"{{title}}\" ({{slug}}) still in force and relevant to how the resort runs today?",
+      "keywords": [
+        "still",
+        "daily",
+        "every",
+        "weekly",
+        "in place",
+        "standard"
+      ],
+      "negativeKeywords": [
+        "pilot ended",
+        "no longer",
+        "discontinued",
+        "closed for good",
+        "abandoned",
+        "suspended indefinitely",
+        "nobody uses"
+      ],
+      "mock": {
+        "temperature": 1.0,
+        "noise": 0.4,
+        "bias": 1.0
+      }
+    },
+    {
+      "name": "superseded",
+      "type": "predicate",
+      "prompt": "Has a later decision replaced \"{{title}}\" ({{slug}})?",
+      "keywords": [
+        "later decision",
+        "replaced by",
+        "superseded by"
+      ],
+      "mock": {
+        "temperature": 0.5,
+        "noise": 0.4,
+        "bias": -0.8
+      }
+    },
+    {
+      "name": "blocked",
+      "type": "predicate",
+      "prompt": "Is \"{{title}}\" ({{slug}}) blocked: agreed, but waiting on someone or something before it can happen?",
+      "keywords": [
+        "waiting on",
+        "blocked",
+        "pending approval",
+        "on hold",
+        "until the"
+      ],
+      "negativeKeywords": [
+        "arrived",
+        "approved in",
+        "unblocked",
+        "done"
+      ],
+      "mock": {
+        "temperature": 0.9,
+        "noise": 0.4,
+        "bias": -1.5
+      }
+    },
+    {
+      "name": "owner-named",
+      "type": "predicate",
+      "prompt": "Does the text of \"{{title}}\" ({{slug}}) name one person who is accountable for carrying it out?",
+      "keywords": [
+        "owned by",
+        "owner",
+        "leads this",
+        "is accountable",
+        "runs it"
+      ],
+      "mock": {
+        "temperature": 0.6,
+        "noise": 0.4,
+        "bias": -1
+      }
+    }
+  ]
+}

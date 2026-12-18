@@ -1,0 +1,30 @@
+{
+  "name": "decision",
+  "title": "Decision",
+  "content": "# {Decision}\n\n## Context\n\n## Decision\n\n## Status notes\n",
+  "frontmatter": {
+    "description": "One entry in the Coconut Cove decision log. The hygiene pass writes its verdict and probabilities to metadata.",
+    "defaultPathPrefix": "decisions",
+    "metadataSchema": {
+      "additionalKeys": "allow",
+      "fields": [
+        { "key": "status", "type": "select", "options": ["proposed", "accepted", "retired"], "required": true },
+        { "key": "area", "type": "select", "options": ["kitchen", "boats", "guest-experience", "facilities", "front-desk", "sustainability"] },
+        { "key": "owner", "type": "string" },
+        { "key": "decided-on", "type": "date" },
+        { "key": "gold-hygiene", "type": "select", "options": ["healthy", "stale", "superseded", "blocked", "needs-owner", "review"] },
+        { "key": "hygiene", "type": "select", "options": ["healthy", "stale", "superseded", "blocked", "needs-owner", "review"] },
+        { "key": "hygiene-band", "type": "select", "options": ["auto", "review"] },
+        { "key": "p-relevant", "type": "number", "min": 0, "max": 1 },
+        { "key": "p-superseded", "type": "number", "min": 0, "max": 1 },
+        { "key": "p-blocked", "type": "number", "min": 0, "max": 1 },
+        { "key": "p-owner-named", "type": "number", "min": 0, "max": 1 },
+        { "key": "superseded-by", "type": "string" },
+        { "key": "decided-by", "type": "string" },
+        { "key": "decision-spec", "type": "string" },
+        { "key": "thresholds", "type": "string" },
+        { "key": "decided-at", "type": "datetime" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "name": "ticket",
+  "title": "Ticket",
+  "content": "# {Ticket}\n\nWhat the guest or crew member asked for, in their words.\n",
+  "frontmatter": {
+    "description": "One request that reached the Coconut Cove ops desk. Evidence in the body; decisions, reviews and provenance in metadata.",
+    "defaultPathPrefix": "tickets",
+    "metadataSchema": {
+      "additionalKeys": "allow",
+      "fields": [
+        {
+          "key": "channel",
+          "type": "select",
+          "options": [
+            "email",
+            "chat",
+            "phone",
+            "desk-note"
+          ]
+        },
+        {
+          "key": "guest",
+          "type": "string"
+        },
+        {
+          "key": "room",
+          "type": "string"
+        },
+        {
+          "key": "received-at",
+          "type": "datetime"
+        },
+        {
+          "key": "split",
+          "type": "select",
+          "options": [
+            "inbox",
+            "calib",
+            "test"
+          ],
+          "description": "inbox: new work. calib and test: held-out history with gold labels."
+        },
+        {
+          "key": "gold-route",
+          "type": "select",
+          "options": [
+            "housekeeping",
+            "maintenance",
+            "kitchen",
+            "boats",
+            "front-desk",
+            "other"
+          ]
+        },
+        {
+          "key": "gold-urgent",
+          "type": "boolean"
+        },
+        {
+          "key": "route",
+          "type": "select",
+          "options": [
+            "housekeeping",
+            "maintenance",
+            "kitchen",
+            "boats",
+            "front-desk",
+            "other"
+          ]
+        },
+        {
+          "key": "route-p",
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        {
+          "key": "route-band",
+          "type": "select",
+          "options": [
+            "auto",
+            "review",
+            "abstain"
+          ]
+        },
+        {
+          "key": "urgent",
+          "type": "boolean"
+        },
+        {
+          "key": "urgent-p",
+          "type": "number",
+          "min": 0,
+          "max": 1,
+          "description": "Probability of yes."
+        },
+        {
+          "key": "urgent-band",
+          "type": "select",
+          "options": [
+            "auto",
+            "review"
+          ]
+        },
+        {
+          "key": "band",
+          "type": "select",
+          "options": [
+            "auto",
+            "review",
+            "abstain"
+          ],
+          "description": "The ticket's overall band: review if any answer needs a person."
+        },
+        {
+          "key": "decided-by",
+          "type": "string"
+        },
+        {
+          "key": "decision-spec",
+          "type": "string"
+        },
+        {
+          "key": "thresholds",
+          "type": "string"
+        },
+        {
+          "key": "decided-at",
+          "type": "datetime"
+        },
+        {
+          "key": "review-route",
+          "type": "select",
+          "options": [
+            "housekeeping",
+            "maintenance",
+            "kitchen",
+            "boats",
+            "front-desk",
+            "other"
+          ]
+        },
+        {
+          "key": "review-urgent",
+          "type": "boolean"
+        },
+        {
+          "key": "review-reason",
+          "type": "select",
+          "options": [
+            "band",
+            "audit"
+          ]
+        },
+        {
+          "key": "review-weight",
+          "type": "number",
+          "min": 1,
+          "description": "1 / the chance this ticket was picked for review: band tickets 1, audited auto tickets 1 / audit rate."
+        },
+        {
+          "key": "reviewed-by",
+          "type": "string"
+        },
+        {
+          "key": "reviewed-at",
+          "type": "datetime"
+        },
+        {
+          "key": "judge-route",
+          "type": "select",
+          "options": [
+            "housekeeping",
+            "maintenance",
+            "kitchen",
+            "boats",
+            "front-desk",
+            "other"
+          ]
+        },
+        {
+          "key": "judge-route-p",
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        {
+          "key": "judge-urgent",
+          "type": "boolean"
+        },
+        {
+          "key": "judge-urgent-p",
+          "type": "number",
+          "min": 0,
+          "max": 1
+        },
+        {
+          "key": "keyword-route",
+          "type": "select",
+          "options": [
+            "housekeeping",
+            "maintenance",
+            "kitchen",
+            "boats",
+            "front-desk",
+            "other"
+          ]
+        },
+        {
+          "key": "keyword-urgent",
+          "type": "boolean"
+        }
+      ]
+    }
+  }
+}

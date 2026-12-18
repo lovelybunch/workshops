@@ -1,0 +1,67 @@
+{
+  "_about": "Cutoffs that turn probabilities into actions. They live in code so a change is a reviewed diff. Exercise 04 proposes new values from reviewer labels; a person copies them here.",
+  "triage": {
+    "route": {
+      "type": "choice",
+      "auto": 0.85,
+      "review": 0.4,
+      "fallback": "other"
+    },
+    "urgent": {
+      "type": "predicate",
+      "yes": 0.7,
+      "no": 0.3
+    }
+  },
+  "hygiene": {
+    "superseded": {
+      "type": "predicate",
+      "yes": 0.75,
+      "no": 0.25
+    },
+    "blocked": {
+      "type": "predicate",
+      "yes": 0.75,
+      "no": 0.3
+    },
+    "relevant": {
+      "type": "predicate",
+      "yes": 0.75,
+      "no": 0.3
+    },
+    "owner-named": {
+      "type": "predicate",
+      "yes": 0.7,
+      "no": 0.3
+    }
+  },
+  "freshness": {
+    "staleness": {
+      "type": "score",
+      "auto": 0.7,
+      "order": [
+        "current",
+        "drift",
+        "outdated",
+        "contradicted"
+      ],
+      "banner_at": "outdated"
+    },
+    "contradiction": {
+      "type": "predicate",
+      "yes": 0.8,
+      "no": 0.2
+    }
+  },
+  "tuning": {
+    "_about": "Targets exercise 04 tunes towards. Also policy: they say what a mistake costs. The review/abstain line for route is not tuned here: whether a weak suggestion helps or anchors a reviewer is a question about reviewers, not about these labels.",
+    "min_n": 8,
+    "triage.route": {
+      "precision": 0.95
+    },
+    "triage.urgent": {
+      "precision": 0.8,
+      "max_miss": 0.02
+    }
+  }
+}
