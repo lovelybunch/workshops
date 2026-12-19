@@ -1,0 +1,24 @@
+$ ../lagoon.mjs changes ../03-typed-records/beachcomb.yml -e parrot
+box-lagoon: serving ../.lagoon/drive
+box-lagoon: read 2026-11-20 Vendor Sync Notes.md
+box-lagoon: read Certificate of Insurance - Reef Runner Logistics 2026.pdf
+box-lagoon: read Coconut Crate Supply - Supply Agreement - SIGNED.docx
+box-lagoon: read Crew Emergency Contacts.docx
+box-lagoon: read Freight Lanes and Rates.csv
+box-lagoon: read Invoices FY2026.xlsx
+box-lagoon: read Q4 Vendor Review.pptx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - SIGNED.pdf
+box-lagoon: read Trade Wind Fuel - Fuel Supply Agreement - SIGNED.md
+🐚 beachcomb 0.1.1 — box-contract-records
+   ~/workshops/beachcomb-box/03-typed-records/beachcomb.yml
+🔍 Since 2026-12-19 23:20: 1 new, 1 changed, 0 moved, 1 deleted, 8 unchanged
+
+New
+  Trade Wind Fuel - Fuel Supply Agreement - SIGNED.md.md
+
+Changed
+  Coconut Crate Supply - Supply Agreement - SIGNED.docx.md
+
+Deleted
+  Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md

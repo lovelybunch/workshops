@@ -1,0 +1,64 @@
+$ ../lagoon.mjs run beachcomb.yml --dry-run
+🐚 beachcomb 0.1.1 — box-two-pass
+   ~/workshops/beachcomb-box/02-two-pass/beachcomb.yml
+
+📚 Sources
+box-lagoon: seeded ~/workshops/beachcomb-box/.lagoon/drive from box-lagoon/drive
+box-lagoon: serving ../.lagoon/drive
+box-lagoon: read 2026-11-20 Vendor Sync Notes.md
+box-lagoon: read Certificate of Insurance - Reef Runner Logistics 2026.pdf
+box-lagoon: read Coconut Crate Supply - Supply Agreement - SIGNED.docx
+box-lagoon: read Crew Emergency Contacts.docx
+box-lagoon: read Freight Lanes and Rates.csv
+box-lagoon: read Invoices FY2026.xlsx
+box-lagoon: read Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf
+box-lagoon: read Q4 Vendor Review.pptx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - SIGNED.pdf
+  corpus (mcp: node · folder 0) — 10 document(s), ~2,266 tokens
+    2026-11-20 Vendor Sync Notes.md.md  1,231 chars  sha256 1816a4359d84…
+    Certificate of Insurance - Reef Runner Logistics 2026.pdf.md  541 chars  sha256 974bfa24bd5d…
+    Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  1,007 chars  sha256 db3fce1e5e52…
+    Crew Emergency Contacts.docx.md  712 chars  sha256 ca25cce3171e…
+    Freight Lanes and Rates.csv.md  365 chars  sha256 17e8094e9b42…
+    Invoices FY2026.xlsx.md  1,274 chars  sha256 6894082cda8b…
+    Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md  924 chars  sha256 61693089b3eb…
+    Q4 Vendor Review.pptx.md  852 chars  sha256 e7a4c2fb17be…
+    Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  1,077 chars  sha256 4df5c0299146…
+    Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  1,079 chars  sha256 fc5bd11212f8…
+  no ledger yet — every document is new
+
+🥥 Coconut
+  target space: driftwood-box
+  writing as: agent 0e50a712-4a2f-4739-bc97-c77965790b0d
+  templates in space: none
+
+🧠 inventory — over document × 10 · anthropic/claude-haiku-5-5
+    10 call(s), ~6,330 input tokens, input cost under $0.01
+    select: documents are chosen at run time from stage "inventory" (documentType); every document is counted here
+
+🧠 close-read — over document × 10 · anthropic/claude-opus-5-5
+    10 call(s), ≥5,848 input tokens (plus upstream stage outputs), input cost ≥$0.02
+    select: documents are chosen at run time from stage "inventory" (personalData); every document is counted here
+
+🧠 digest — over corpus × 1 · anthropic/claude-opus-5-5
+    1 call(s), ≥3,049 input tokens (plus upstream stage outputs), input cost ≥$0.01
+
+🗺️  Would land
+    driftwood-box/mango-freight/contracts/2026-11-20-vendor-sync-notes-md
+    driftwood-box/mango-freight/contracts/certificate-of-insurance-reef-runner-logistics-2026-pdf
+    driftwood-box/mango-freight/contracts/coconut-crate-supply-supply-agreement-signed-docx
+    driftwood-box/mango-freight/contracts/crew-emergency-contacts-docx
+    driftwood-box/mango-freight/contracts/freight-lanes-and-rates-csv
+    driftwood-box/mango-freight/contracts/invoices-fy2026-xlsx
+    driftwood-box/mango-freight/contracts/palm-shade-cold-storage-warehouse-lease-signed-pdf
+    driftwood-box/mango-freight/contracts/q4-vendor-review-pptx
+    driftwood-box/mango-freight/contracts/reef-runner-logistics-master-services-agreement-draft-v2-docx
+    driftwood-box/mango-freight/contracts/reef-runner-logistics-master-services-agreement-signed-pdf
+    driftwood-box/mango-freight/drive-digest
+    driftwood-box/mango-freight/SOURCE-MANIFEST
+    driftwood-box/mango-freight/runs/run-20261219T231952Z-changes
+    driftwood-box/mango-freight/drive-map
+    driftwood-box/mango-freight/runs/run-20261219T231952Z
+
+🧪 Dry run ok — 10 document(s), 3 stage(s), 21 model call(s), ≥15,227 input tokens, 15 landing(s) planned. No model was called and nothing was written to Coconut.

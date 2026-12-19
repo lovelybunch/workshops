@@ -1,0 +1,17 @@
+$ npx coco meta get driftwood-box/vendor-contracts/palm-shade-cold-storage
+key                             value                                             updated by  updated
+------------------------------  ------------------------------------------------  ----------  ----------------
+annual-value                    240000                                            beachcomb   2026-12-19 23:20
+auto-renew                      "no"                                              beachcomb   2026-12-19 23:20
+beachcomb-source-missing-since  "2026-12-19"                                      beachcomb   2026-12-19 23:21
+beachcomb-source-note           "source file Palm Shade Cold Storage - Warehous…  beachcomb   2026-12-19 23:21
+beachcomb-source-status         "missing"                                         beachcomb   2026-12-19 23:21
+box-file-id                     "323586119195"                                    beachcomb   2026-12-19 23:20
+notice-by                       "2028-04-01"                                      beachcomb   2026-12-19 23:20
+notice-days                     90                                                beachcomb   2026-12-19 23:20
+renewal-date                    "2028-06-30"                                      beachcomb   2026-12-19 23:20
+source-file                     "Palm Shade Cold Storage - Warehouse Lease - SI…  beachcomb   2026-12-19 23:20
+status                          "active"                                          beachcomb   2026-12-19 23:20
+template                        "vendor-contract"                                 beachcomb   2026-12-19 23:20
+template-version                1                                                 beachcomb   2026-12-19 23:20
+vendor                          "Palm Shade Cold Storage"                         beachcomb   2026-12-19 23:20

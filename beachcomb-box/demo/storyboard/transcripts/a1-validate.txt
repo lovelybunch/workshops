@@ -1,0 +1,4 @@
+$ ../lagoon.mjs validate beachcomb.yml
+🐚 beachcomb 0.1.1 — box-two-pass
+   ~/workshops/beachcomb-box/02-two-pass/beachcomb.yml
+✅ valid — target driftwood-box; 1 source(s), 2 model(s), 3 stage(s): inventory → close-read → digest

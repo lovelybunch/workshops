@@ -1,0 +1,8 @@
+$ npm run tide
+
+> coconut-beachcomb-box@0.1.0 tide
+> node scripts/tide.mjs
+
+changed: Coconut Crate Supply - Supply Agreement - SIGNED.docx (Amendment No. 1: Renewal Date now 31 July 2027)
+added:   Trade Wind Fuel - Fuel Supply Agreement - SIGNED.md (renews 28 February 2027)
+deleted: Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf (lease filed elsewhere)

@@ -1,0 +1,2 @@
+$ npx coco page put driftwood-box/templates/vendor-contract --title "Vendor contract" --frontmatter "$(cat template/vendor-contract.json)" --file template/vendor-contract.md
+Created driftwood-box/templates/vendor-contract (v1).

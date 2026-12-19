@@ -1,0 +1,63 @@
+$ ../lagoon.mjs run ../03-typed-records/beachcomb.yml -e parrot
+🐚 beachcomb 0.1.1 — box-contract-records
+   ~/workshops/beachcomb-box/03-typed-records/beachcomb.yml
+
+📚 Sources
+box-lagoon: serving ../.lagoon/drive
+box-lagoon: read 2026-11-20 Vendor Sync Notes.md
+box-lagoon: read Certificate of Insurance - Reef Runner Logistics 2026.pdf
+box-lagoon: read Coconut Crate Supply - Supply Agreement - SIGNED.docx
+box-lagoon: read Crew Emergency Contacts.docx
+box-lagoon: read Freight Lanes and Rates.csv
+box-lagoon: read Invoices FY2026.xlsx
+box-lagoon: read Q4 Vendor Review.pptx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - SIGNED.pdf
+box-lagoon: read Trade Wind Fuel - Fuel Supply Agreement - SIGNED.md
+  corpus (mcp: node · folder 0) — 10 document(s), ~2,341 tokens
+    2026-11-20 Vendor Sync Notes.md.md  1,231 chars  sha256 1816a4359d84…
+    Certificate of Insurance - Reef Runner Logistics 2026.pdf.md  541 chars  sha256 974bfa24bd5d…
+    Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  1,240 chars  sha256 d718cd0ff812…
+    Crew Emergency Contacts.docx.md  712 chars  sha256 ca25cce3171e…
+    Freight Lanes and Rates.csv.md  365 chars  sha256 17e8094e9b42…
+    Invoices FY2026.xlsx.md  1,274 chars  sha256 6894082cda8b…
+    Q4 Vendor Review.pptx.md  852 chars  sha256 e7a4c2fb17be…
+    Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  1,077 chars  sha256 4df5c0299146…
+    Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  1,079 chars  sha256 fc5bd11212f8…
+    Trade Wind Fuel - Fuel Supply Agreement - SIGNED.md.md  992 chars  sha256 91b79ae0ce7b…
+  changes since 2026-12-19 23:20: 1 new, 1 changed, 0 moved, 1 deleted, 8 unchanged
+
+🥥 Coconut
+  target space: driftwood-box
+  writing as: agent 0e50a712-4a2f-4739-bc97-c77965790b0d
+  templates in space: vendor-contract
+    🏷️  flagged driftwood-box/vendor-contracts/palm-shade-cold-storage — source Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md is gone
+
+🧠 inventory — over document × 10 · openai-compatible/parrot
+    ♻️  2026-11-20 Vendor Sync Notes.md.md  unchanged since run-20261219T231959Z
+    ♻️  Certificate of Insurance - Reef Runner Logistics 2026.pdf.md  unchanged since run-20261219T231959Z
+    ♻️  Crew Emergency Contacts.docx.md  unchanged since run-20261219T231959Z
+    ♻️  Freight Lanes and Rates.csv.md  unchanged since run-20261219T231959Z
+    ♻️  Invoices FY2026.xlsx.md  unchanged since run-20261219T231959Z
+    ♻️  Q4 Vendor Review.pptx.md  unchanged since run-20261219T231959Z
+    ♻️  Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  unchanged since run-20261219T231959Z
+    ♻️  Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  unchanged since run-20261219T231959Z
+    ✅ Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  722 in / 45 out
+    ✅ Trade Wind Fuel - Fuel Supply Agreement - SIGNED.md.md  659 in / 43 out
+    select: 3 of 10 document(s) pass inventory.signedContract
+
+🧠 contract-record — over document × 3 · openai-compatible/parrot
+    ♻️  Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  unchanged since run-20261219T231959Z
+    ✅ Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  751 in / 234 out
+    ✅ Trade Wind Fuel - Fuel Supply Agreement - SIGNED.md.md  689 in / 228 out
+    🥥 updated driftwood-box/vendor-contracts/reef-runner-logistics
+    🥥 updated driftwood-box/vendor-contracts/coconut-crate-supply
+    🥥 created driftwood-box/vendor-contracts/trade-wind-fuel
+
+🧾 Manifest & receipt
+    🥥 updated driftwood-box/vendor-register/SOURCE-MANIFEST
+    🥥 created driftwood-box/vendor-register/runs/run-20261219T232105Z-changes
+    🥥 created driftwood-box/vendor-register/runs/run-20261219T232105Z
+
+🎉 Done — run-20261219T232105Z: 4 model call(s) + 9 reused, 2,821 in / 550 out, $0.02; pages: 3 created, 3 updated, 0 skipped, 0 failed.
+   run log: ~/workshops/beachcomb-box/03-typed-records/.beachcomb/runs/run-20261219T232105Z

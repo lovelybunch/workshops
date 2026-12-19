@@ -1,0 +1,2 @@
+$ grep -rl "Pineapple Lane" .beachcomb/runs/*/prompts
+.beachcomb/runs/run-20261219T231953Z/prompts/inventory/crew-emergency-contacts-docx.md

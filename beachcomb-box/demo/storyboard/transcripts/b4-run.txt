@@ -1,0 +1,62 @@
+$ ../lagoon.mjs run beachcomb.yml -e parrot
+🐚 beachcomb 0.1.1 — box-contract-records
+   ~/workshops/beachcomb-box/03-typed-records/beachcomb.yml
+
+📚 Sources
+box-lagoon: serving ../.lagoon/drive
+box-lagoon: read 2026-11-20 Vendor Sync Notes.md
+box-lagoon: read Certificate of Insurance - Reef Runner Logistics 2026.pdf
+box-lagoon: read Coconut Crate Supply - Supply Agreement - SIGNED.docx
+box-lagoon: read Crew Emergency Contacts.docx
+box-lagoon: read Freight Lanes and Rates.csv
+box-lagoon: read Invoices FY2026.xlsx
+box-lagoon: read Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf
+box-lagoon: read Q4 Vendor Review.pptx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - SIGNED.pdf
+  corpus (mcp: node · folder 0) — 10 document(s), ~2,266 tokens
+    2026-11-20 Vendor Sync Notes.md.md  1,231 chars  sha256 1816a4359d84…
+    Certificate of Insurance - Reef Runner Logistics 2026.pdf.md  541 chars  sha256 974bfa24bd5d…
+    Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  1,007 chars  sha256 db3fce1e5e52…
+    Crew Emergency Contacts.docx.md  712 chars  sha256 ca25cce3171e…
+    Freight Lanes and Rates.csv.md  365 chars  sha256 17e8094e9b42…
+    Invoices FY2026.xlsx.md  1,274 chars  sha256 6894082cda8b…
+    Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md  924 chars  sha256 61693089b3eb…
+    Q4 Vendor Review.pptx.md  852 chars  sha256 e7a4c2fb17be…
+    Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  1,077 chars  sha256 4df5c0299146…
+    Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  1,079 chars  sha256 fc5bd11212f8…
+  no ledger yet — every document is new
+
+🥥 Coconut
+  target space: driftwood-box
+  writing as: agent 0e50a712-4a2f-4739-bc97-c77965790b0d
+  templates in space: vendor-contract
+
+🧠 inventory — over document × 10 · openai-compatible/parrot
+    ✅ 2026-11-20 Vendor Sync Notes.md.md  709 in / 37 out
+    ✅ Certificate of Insurance - Reef Runner Logistics 2026.pdf.md  549 in / 49 out
+    ✅ Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  664 in / 45 out
+    ✅ Crew Emergency Contacts.docx.md  578 in / 36 out
+    ✅ Freight Lanes and Rates.csv.md  490 in / 42 out
+    ✅ Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md  644 in / 44 out
+    ✅ Invoices FY2026.xlsx.md  714 in / 33 out
+    ✅ Q4 Vendor Review.pptx.md  609 in / 34 out
+    ✅ Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  687 in / 48 out
+    ✅ Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  686 in / 45 out
+    select: 3 of 10 document(s) pass inventory.signedContract
+
+🧠 contract-record — over document × 3 · openai-compatible/parrot
+    ✅ Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  693 in / 234 out
+    ✅ Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md  673 in / 238 out
+    ✅ Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  713 in / 247 out
+    🥥 created driftwood-box/vendor-contracts/coconut-crate-supply
+    🥥 created driftwood-box/vendor-contracts/palm-shade-cold-storage
+    🥥 created driftwood-box/vendor-contracts/reef-runner-logistics
+
+🧾 Manifest & receipt
+    🥥 created driftwood-box/vendor-register/SOURCE-MANIFEST
+    🥥 created driftwood-box/vendor-register/runs/run-20261219T231959Z-changes
+    🥥 created driftwood-box/vendor-register/runs/run-20261219T231959Z
+
+🎉 Done — run-20261219T231959Z: 13 model call(s), 8,409 in / 1,132 out, $0.02; pages: 6 created, 0 updated, 0 skipped, 0 failed.
+   run log: ~/workshops/beachcomb-box/03-typed-records/.beachcomb/runs/run-20261219T231959Z

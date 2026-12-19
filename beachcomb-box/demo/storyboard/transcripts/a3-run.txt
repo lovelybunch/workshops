@@ -1,0 +1,70 @@
+$ ../lagoon.mjs run beachcomb.yml -e parrot
+🐚 beachcomb 0.1.1 — box-two-pass
+   ~/workshops/beachcomb-box/02-two-pass/beachcomb.yml
+
+📚 Sources
+box-lagoon: serving ../.lagoon/drive
+box-lagoon: read 2026-11-20 Vendor Sync Notes.md
+box-lagoon: read Certificate of Insurance - Reef Runner Logistics 2026.pdf
+box-lagoon: read Coconut Crate Supply - Supply Agreement - SIGNED.docx
+box-lagoon: read Crew Emergency Contacts.docx
+box-lagoon: read Freight Lanes and Rates.csv
+box-lagoon: read Invoices FY2026.xlsx
+box-lagoon: read Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf
+box-lagoon: read Q4 Vendor Review.pptx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx
+box-lagoon: read Reef Runner Logistics - Master Services Agreement - SIGNED.pdf
+  corpus (mcp: node · folder 0) — 10 document(s), ~2,266 tokens
+    2026-11-20 Vendor Sync Notes.md.md  1,231 chars  sha256 1816a4359d84…
+    Certificate of Insurance - Reef Runner Logistics 2026.pdf.md  541 chars  sha256 974bfa24bd5d…
+    Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  1,007 chars  sha256 db3fce1e5e52…
+    Crew Emergency Contacts.docx.md  712 chars  sha256 ca25cce3171e…
+    Freight Lanes and Rates.csv.md  365 chars  sha256 17e8094e9b42…
+    Invoices FY2026.xlsx.md  1,274 chars  sha256 6894082cda8b…
+    Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md  924 chars  sha256 61693089b3eb…
+    Q4 Vendor Review.pptx.md  852 chars  sha256 e7a4c2fb17be…
+    Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  1,077 chars  sha256 4df5c0299146…
+    Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  1,079 chars  sha256 fc5bd11212f8…
+  no ledger yet — every document is new
+
+🥥 Coconut
+  target space: driftwood-box
+  writing as: agent 0e50a712-4a2f-4739-bc97-c77965790b0d
+  templates in space: none
+
+🧠 inventory — over document × 10 · openai-compatible/parrot
+    ✅ 2026-11-20 Vendor Sync Notes.md.md  709 in / 37 out
+    ✅ Certificate of Insurance - Reef Runner Logistics 2026.pdf.md  549 in / 49 out
+    ✅ Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  664 in / 45 out
+    ✅ Crew Emergency Contacts.docx.md  578 in / 36 out
+    ✅ Freight Lanes and Rates.csv.md  490 in / 42 out
+    ✅ Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md  644 in / 44 out
+    ✅ Invoices FY2026.xlsx.md  714 in / 33 out
+    ✅ Q4 Vendor Review.pptx.md  609 in / 34 out
+    ✅ Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  687 in / 48 out
+    ✅ Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  686 in / 45 out
+    select: 4 of 10 document(s) pass inventory.documentType
+
+🧠 close-read — over document × 4 · openai-compatible/parrot
+    ✅ Coconut Crate Supply - Supply Agreement - SIGNED.docx.md  616 in / 239 out
+    ✅ Palm Shade Cold Storage - Warehouse Lease - SIGNED.pdf.md  595 in / 237 out
+    ✅ Reef Runner Logistics - Master Services Agreement - DRAFT v2.docx.md  639 in / 245 out
+    ✅ Reef Runner Logistics - Master Services Agreement - SIGNED.pdf.md  638 in / 250 out
+    🥥 created driftwood-box/mango-freight/contracts/coconut-crate-supply-supply-agreement-signed-docx
+    🥥 created driftwood-box/mango-freight/contracts/reef-runner-logistics-master-services-agreement-signed-pdf
+    🥥 created driftwood-box/mango-freight/contracts/reef-runner-logistics-master-services-agreement-draft-v2-docx
+    🥥 created driftwood-box/mango-freight/contracts/palm-shade-cold-storage-warehouse-lease-signed-pdf
+    select: 9 of 10 document(s) pass inventory.personalData (excluded)
+
+🧠 digest — over corpus × 1 · openai-compatible/parrot
+    ✅ corpus  2,828 in / 610 out
+    🥥 created driftwood-box/mango-freight/drive-digest
+
+🧾 Manifest & receipt
+    🥥 created driftwood-box/mango-freight/SOURCE-MANIFEST
+    🥥 created driftwood-box/mango-freight/runs/run-20261219T231953Z-changes
+    🥥 created driftwood-box/mango-freight/drive-map
+    🥥 created driftwood-box/mango-freight/runs/run-20261219T231953Z
+
+🎉 Done — run-20261219T231953Z: 15 model call(s), 11,646 in / 1,994 out, $0.05; pages: 9 created, 0 updated, 0 skipped, 0 failed.
+   run log: ~/workshops/beachcomb-box/02-two-pass/.beachcomb/runs/run-20261219T231953Z

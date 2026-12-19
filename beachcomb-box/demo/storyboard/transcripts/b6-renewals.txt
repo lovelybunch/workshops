@@ -1,0 +1,11 @@
+$ npm run renewals -- --as-of 2026-12-17
+
+> coconut-beachcomb-box@0.1.0 renewals
+> node scripts/renewals.mjs --as-of 2026-12-17
+
+$ coco query --space driftwood-box --filter 'vendor:exists' --filter 'renewal-date>=2026-12-17' --filter 'renewal-date<=2027-03-17' --filter 'beachcomb-source-status:missing' --order-by renewal-date
+
+path                                                  title                                   renewal-date  updated
+----------------------------------------------------  --------------------------------------  ------------  ----------------
+driftwood-box/vendor-contracts/coconut-crate-supply   Coconut Crate Supply: vendor contract   "2027-01-31"  2026-12-19 23:20
+driftwood-box/vendor-contracts/reef-runner-logistics  Reef Runner Logistics: vendor contract  "2027-03-15"  2026-12-19 23:20

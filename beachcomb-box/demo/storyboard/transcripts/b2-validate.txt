@@ -1,0 +1,4 @@
+$ ../lagoon.mjs validate beachcomb.yml
+🐚 beachcomb 0.1.1 — box-contract-records
+   ~/workshops/beachcomb-box/03-typed-records/beachcomb.yml
+✅ valid — target driftwood-box; 1 source(s), 2 model(s), 2 stage(s): inventory → contract-record

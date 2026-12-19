@@ -1,0 +1,4 @@
+$ npx coco query --space driftwood-box --filter beachcomb-source-status=missing
+path                                                    title                                     updated
+------------------------------------------------------  ----------------------------------------  ----------------
+driftwood-box/vendor-contracts/palm-shade-cold-storage  Palm Shade Cold Storage: vendor contract  2026-12-19 23:20

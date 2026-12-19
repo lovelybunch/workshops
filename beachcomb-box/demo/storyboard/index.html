@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Beachcomb over Box: demo storyboard</title>
+<meta name="claude:search" content="Interactive storyboard for the Beachcomb over Box demo film: 15 shots across a Box stand-in, a terminal with real beachcomb and coco output, real Coconut captures and a mock Claude chat, with the talk track line for each shot.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="app-top">
+  <div class="app-title">
+    <h1>Beachcomb over Box</h1>
+    <p>Demo storyboard, draft 1</p>
+  </div>
+  <ul class="app-meta">
+    <li id="meta-count"></li>
+    <li id="meta-time"></li>
+    <li id="meta-words"></li>
+    <li class="warn">Stand-in drive and model</li>
+  </ul>
+  <button type="button" id="focus" aria-pressed="false" title="Hide the shot list (F)">Stage only</button>
+</header>
+
+<div class="app">
+  <nav id="rail" aria-label="Shots"></nav>
+
+  <section class="main">
+    <div id="fit"><div id="stage" aria-live="off"></div></div>
+
+    <div class="transport">
+      <button type="button" id="prev" title="Previous shot (left arrow)">Prev</button>
+      <button type="button" id="play" class="primary" aria-pressed="false" title="Play the sequence (space)">Play</button>
+      <button type="button" id="next" title="Next shot (right arrow)">Next</button>
+      <button type="button" id="replay" title="Replay this shot's motion (R)">Replay shot</button>
+      <div class="bar" aria-hidden="true"><div id="bar-fill"></div></div>
+    </div>
+
+    <article class="caption">
+      <div class="cap-head">
+        <span id="cap-n"></span>
+        <span id="cap-title"></span>
+        <span id="cap-surface"></span>
+        <span id="cap-time"></span>
+        <span id="cap-frames" role="group" aria-label="Frames in this shot" hidden></span>
+      </div>
+      <p id="cap-line"></p>
+      <dl>
+        <div><dt>On screen</dt><dd id="cap-screen"></dd></div>
+        <div id="cap-truth-row"><dt>What's real</dt><dd id="cap-truth"></dd></div>
+        <div id="cap-cmds-row"><dt>Commands</dt><dd><ul id="cap-cmds"></ul></dd></div>
+      </dl>
+    </article>
+  </section>
+</div>
+
+<script src="transcripts.js"></script>
+<script src="shots.js"></script>
+<script src="player.js"></script>
+</body>
+</html>

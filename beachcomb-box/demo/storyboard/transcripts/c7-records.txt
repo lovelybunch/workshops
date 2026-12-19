@@ -1,0 +1,7 @@
+$ npx coco records list driftwood-box vendor-contract
+path                                                    title                                     annual-value  auto-renew  box-file-id     notice-by     notice-days  updated
+------------------------------------------------------  ----------------------------------------  ------------  ----------  --------------  ------------  -----------  ----------------
+driftwood-box/vendor-contracts/coconut-crate-supply     Coconut Crate Supply: vendor contract     69000         "yes"       "146249587862"  "2027-06-16"  45           2026-12-19 23:21
+driftwood-box/vendor-contracts/palm-shade-cold-storage  Palm Shade Cold Storage: vendor contract  240000        "no"        "323586119195"  "2028-04-01"  90           2026-12-19 23:20
+driftwood-box/vendor-contracts/reef-runner-logistics    Reef Runner Logistics: vendor contract    176500        "yes"       "355528051649"  "2027-01-14"  60           2026-12-19 23:21
+driftwood-box/vendor-contracts/trade-wind-fuel          Trade Wind Fuel: vendor contract          310000        "yes"       "618014589185"  "2027-01-29"  30           2026-12-19 23:21
